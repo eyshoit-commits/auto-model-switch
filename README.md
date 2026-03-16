@@ -86,3 +86,4 @@ Contributions are welcome! Please file issues or submit pull requests on the Git
 ## License
 
 MIT License. See the [LICENSE](LICENSE) file for details.
+# auto-model-switch
